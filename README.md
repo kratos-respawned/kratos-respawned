@@ -16,10 +16,10 @@ Software engineer at PagarBook. After hours I write small, fast native apps for 
 <tr>
 <td width="33%" valign="top">
 <p align="center">
-<img src="assets/masks.png" width="80" alt="Masks icon"><br>
-<b>Masks</b><br>
+<img src="assets/rook.png" width="80" alt="Rook icon"><br>
+<b>Rook</b><br>
 An agent-first browser where every tab wears a mask<br><br>
-<img src="https://img.shields.io/badge/binary-2.9%20MB-blue" alt="2.9 MB binary">
+<img src="https://img.shields.io/badge/binary-4.6%20MB-blue" alt="4.6 MB binary">
 <img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="0 dependencies">
 <img src="https://img.shields.io/badge/repo-private-lightgrey" alt="Private repo">
 </p>
@@ -65,7 +65,7 @@ A Finder replacement for developers<br><br>
 
 All three are plain Swift and AppKit.
 
-### Security work inside Masks
+### Security work inside Rook
 
 <table>
 <tr>
@@ -78,7 +78,7 @@ All three are plain Swift and AppKit.
 </tr>
 <tr>
 <td><b>Private line</b></td>
-<td>Masks can hand a download to Hop along with the site login it needs. Each app verifies the other's code signature before any request moves, so no other process can pose as either app.</td>
+<td>Rook can hand a download to Hop along with the site login it needs. Each app verifies the other's code signature before any request moves, so no other process can pose as either app.</td>
 </tr>
 </table>
 

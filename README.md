@@ -40,12 +40,12 @@ A macOS launcher with dev tools built in<br><br>
 </td>
 <td width="33%" align="center" valign="top">
 <br>
-<img src="assets/burrow.png" width="80" alt="Burrow icon"><br>
-<b>Burrow</b><br>
+<a href="https://github.com/kratos-respawned/burrow"><img src="assets/burrow.png" width="80" alt="Burrow icon"></a><br>
+<b><a href="https://github.com/kratos-respawned/burrow">Burrow</a></b><br>
 A Finder replacement for developers<br><br>
 <img src="https://img.shields.io/badge/-0.9%20MB-F54900?style=flat-square&labelColor=0C0A09&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xMiAyIDMgN3YxMGw5IDUgOS01Vjd6Ii8%2BPHBhdGggZD0iTTMgN2w5IDUgOS01TTEyIDEydjEwIi8%2BPC9zdmc%2B&logoColor=white" align="middle" alt="0.9 MB">
 <img src="https://img.shields.io/badge/-0%20deps-F54900?style=flat-square&labelColor=0C0A09&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xMiAzIDIgOGwxMCA1IDEwLTV6Ii8%2BPHBhdGggZD0iTTIgMTNsMTAgNSAxMC01Ii8%2BPC9zdmc%2B&logoColor=white" align="middle" alt="0 deps">
-<img src="https://img.shields.io/badge/-private-F54900?style=flat-square&labelColor=0C0A09&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxyZWN0IHg9IjQiIHk9IjExIiB3aWR0aD0iMTYiIGhlaWdodD0iMTAiIHJ4PSIyIi8%2BPHBhdGggZD0iTTggMTFWN2E0IDQgMCAwIDEgOCAwdjQiLz48L3N2Zz4%3D&logoColor=white" align="middle" alt="private">
+<img src="https://img.shields.io/badge/-4%20ms-F54900?style=flat-square&labelColor=0C0A09&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xMyAyIDQgMTRoN2wtMSA4IDktMTJoLTd6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white" align="middle" alt="4 ms">
 <br><br>
 </td>
 </tr>
@@ -74,7 +74,7 @@ A Finder replacement for developers<br><br>
 <td valign="top">
 <br>
 <ul>
-<li>Folders list through native kernel calls</li>
+<li>Folders list through native kernel calls, 10,000 files in 4&nbsp;ms</li>
 <li>Search on its own index that skips <code>node_modules</code> and build folders</li>
 <li>Git branch and sibling worktrees in the status bar</li>
 </ul>

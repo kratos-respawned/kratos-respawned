@@ -88,10 +88,7 @@ A Finder replacement for developers<br><br>
 A container runtime for the Mac
 </td>
 <td colspan="2" align="center" valign="middle">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/tug-dark.svg">
-<img src="assets/tug-light.svg" width="375" alt="A tugboat towing a barge of containers, flying a next up flag">
-</picture>
+<img src="assets/tug.svg" width="375" alt="A tugboat towing a barge of containers, flying a next up flag">
 </td>
 </tr>
 </tbody>

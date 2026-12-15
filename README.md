@@ -149,19 +149,19 @@ A language model I am raising from scratch on my laptop.
 I work across the backend, the web app, the mobile apps and the desktop.
 
 ```text
-    .-       -.           .---------.           .---------.
-      .-----.             |  09:41  |           | FORM 16 |-.
-    | | o o | |           |         |           | ------- | |-.
-      |  ^  |             |  (o_o)  |           | ------- | | |
-    | | '-' | |           |         |           |   sig   | | |
-      '-----'             '----+----'           '---------' | |
-    '-       -'              --+--                '---------' |
-                                                    '---------'
+    .---------.           .---------.
+    |  09:41  |           | FORM 16 |-.
+    |         |           | ------- | |-.
+    |  (o_o)  |           | ------- | | |
+    |         |           |   sig   | | |
+    '----+----'           '---------' | |
+       --+--                '---------' |
+                              '---------'
 
-    faces                 kiosks                SignX
-    face recognition      device management     a Tauri app, 2.7 MB
-    built in-house,       for the attendance    low-level Rust and a
-    from scratch          kiosks                hand-written PDF writer
+    kiosks                SignX
+    device management     a Tauri app, 2.7 MB
+    for the attendance    low-level Rust and a
+    kiosks                hand-written PDF writer
 
 
     SignX   no-PIN checks ---> one PIN ---> the whole batch signed
